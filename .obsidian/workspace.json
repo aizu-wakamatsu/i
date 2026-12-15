@@ -8,16 +8,6 @@
         "type": "tabs",
         "children": [
           {
-            "id": "3efd35ea92200516",
-            "type": "leaf",
-            "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "新規タブ"
-            }
-          },
-          {
             "id": "a3f3702fc85161cd",
             "type": "leaf",
             "state": {
@@ -237,15 +227,15 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "3efd35ea92200516",
+  "active": "10952f838b9a1248",
   "lastOpenFiles": [
     "Projector.md",
     "本　メモ/作曲少女～平凡な私が14日間で曲を作れるようになった話～.md",
     "本　メモ/借りた.md",
     "本　メモ/9.md",
-    "製品情報/ROG CROSSHAIR.md",
+    "PCパーツ/ROG CROSSHAIR.md",
     "製品情報/VIERA.canvas",
-    "製品情報/Intel Core.canvas",
+    "PCパーツ/Intel Core.canvas",
     "製品情報/Full HD Projector.md",
     "製品情報/DLA-HD1.png",
     "シャットダウン後のPCのパーツが完全に停止しない.md",
