@@ -96,12 +96,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "無題のファイル.md",
+                "file": "シャットダウン後のPCのパーツが完全に停止しない.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "無題のファイル"
+              "title": "シャットダウン後のPCのパーツが完全に停止しない"
             }
           }
         ],
@@ -262,7 +262,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -278,8 +279,9 @@
   },
   "active": "a6a315b0aa76dfce",
   "lastOpenFiles": [
-    "Projector.md",
     "無題のファイル.md",
+    "シャットダウン後のPCのパーツが完全に停止しない.md",
+    "Projector.md",
     "製品情報/Full HD Projector.md",
     "Pasted image 20261115140907.png",
     "製品情報/Intel Core.canvas",
@@ -324,7 +326,6 @@
     "日記/3月.md",
     "日記/2月.md",
     "ntwkx/名前・アドレス解決/RARP.md",
-    "ntwkx/名前・アドレス解決/DNS.md",
-    "ntwkx/名前・アドレス解決/ARP.md"
+    "ntwkx/名前・アドレス解決/DNS.md"
   ]
 }
