@@ -8,6 +8,8 @@ D[Xbox]
 E[PlayStation]
 F[前面入力]
 ANT[メディアコンセント]
+GW[NWゲートウェイ]
+HUB[L2SW]
 TV[テレビ]
 MSD[マルチスイッチャ]
 HDBT[HDBaseT Rx]
@@ -22,7 +24,7 @@ E -- INPUT4 --> MSD
 F -- INPUT1 --> MSD
 MSD -- HDMI1 --> AMP
 AMP -- HDMI2 --> TV
-MSD -- Cat5e --> HDBT
+MSD -- HDBaseT INPUT --> HDBT
 HDBT -- HDMI --> VP
 SW -- HDMI3 --> TV
 SW -- INPUT2 --> MSD
@@ -30,7 +32,16 @@ SW -- INPUT2 --> MSD
 MSD -- INPUT9/10 --> ミキサ
 ミキサ -- LINE1 --> AMP
 
-ANT -- アンテナ線 --> B
-B -- 
+ANT -- アンテナ線 --> C
+C -- アンテナ線 --> B
+B -- アンテナ線 --> A
+A -- アンテナ線 --> TV
+
+ANT -- WAN --> GW
+GW -- Cat6 --> HUB
+HUB -- --> TV
+HUB -- --> B
+HUB -- --> C
+HUB -- --> D
 ```
 
