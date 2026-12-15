@@ -4,18 +4,18 @@ flowchart LR
 A[Panasonic DMR-BR100]
 B[Panasonic DMR-BRT260]
 C[STB]
-D[Xbox One]
+D[Xbox]
 E[PlayStation]
-TV[Panasonic TV-43W80B]
-MSD[IDK MSD-501]
+TV[テレビ]
+MSD[マルチスイッチャ]
 HDBT[HDBaseT Rx]
-VP[HC3800]
-AMP[HTX-35HDX]
+VP[プロジェクタ]
+AMP[AVアンプ]
 SW[HDMIセレクタ]
 B -- HDMI1 --> TV
 A -- HDMI2 --> AMP
 C -- HDMI --> SW
-D
+D -- INPUT3 --> MSD
 E -- INPUT4 --> MSD
 MSD -- HDMI1 --> AMP
 AMP -- HDMI2 --> TV
