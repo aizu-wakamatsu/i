@@ -90,16 +90,16 @@ VP[プロジェクタ]
 AMP[AVアンプ]
 SW[HDMIセレクタ]
 B -- HDMI1 --> TV
-A -- HDMI2 --> AMP
+A -- HDMI1 --> AMP
 C -- HDMI --> SW
-D -- INPUT3 --> AMP
+D -- HDMI3 --> AMP
 E -- INPUT4 --> MSD
-F -- INPUT1 --> AMP
-MSD -- HDMI1 --> AMP
-AMP -- HDMI2 --> TV
+F -- INPUT1 --> MSD
+MSD -- HDMI1 --> TV
+AMP -- INPUT2 --> MSD
 MSD -- HDBaseT INPUT --> HDBT
 HDBT -- HDMI --> VP
 SW -- HDMI3 --> TV
-SW -- INPUT2 --> AMP
+SW -- HDMI2 --> AMP
 ```
 
