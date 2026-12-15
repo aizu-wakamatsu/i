@@ -1,8 +1,8 @@
 
 ```mermaid
 flowchart LR
-A[Panasonic DMR-BR100]
-B[Panasonic DMR-BRT260]
+A["BD①(BR100)"]
+B["BD②(BRT260)"]
 C[STB]
 D[Xbox]
 E[PlayStation]
@@ -18,6 +18,7 @@ C -- HDMI --> SW
 D -- INPUT3 --> MSD
 E -- INPUT4 --> MSD
 MSD -- HDMI1 --> AMP
+MSD -- LINE1 --> AMP
 AMP -- HDMI2 --> TV
 MSD -- Cat5e --> HDBT
 HDBT -- HDMI --> VP
